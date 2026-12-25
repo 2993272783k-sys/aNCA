@@ -97,7 +97,7 @@ EXCL_COLOR_PARAM <- "#FFF3CD"  # yellow — parameter exclusion
       xbtn_id = xbtn_id,
       exclude_nca = nca_checked,
       exclude_tlg = tlg_checked
-    ),
+    ))
     exclusion_list(append(current, list_new_reason))
     updateTextInput(session, "exclusion_reason", value = "")
     updateReactable(table_id, selected = NA)
