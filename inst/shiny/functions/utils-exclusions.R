@@ -97,7 +97,7 @@ EXCL_COLOR_PARAM <- "#FFF3CD"  # yellow — parameter exclusion
       xbtn_id = xbtn_id,
       exclude_nca = nca_checked,
       exclude_tlg = tlg_checked
-    ))
+    ),
     exclusion_list(append(current, list_new_reason))
     updateTextInput(session, "exclusion_reason", value = "")
     updateReactable(table_id, selected = NA)
@@ -177,6 +177,7 @@ EXCL_COLOR_PARAM <- "#FFF3CD"  # yellow — parameter exclusion
             ns(value),
             label = NULL,
             icon = shiny::icon("times"),
+            `aria-label` = "Remove exclusion",
             class = "btn btn-link btn-sm",
             style = "padding:2px 6px;"
           )
